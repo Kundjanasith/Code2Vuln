@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{Dataset splits and their overlap with the training set}\label{tab:splits}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrr}
+\toprule
+Split & Part & Functions & Advisories & Repos & Repo seen (\%) & Summary seen (\%) \\
+\midrule
+Repo-disjoint & train & 3,232 & 1,740 & 575 & -- & -- \\
+ & valid & 442 & 228 & 72 & 0.0 & 0.2 \\
+ & test & 433 & 208 & 71 & 0.0 & 1.8 \\
+\midrule
+Temporal & train & 3,254 & 1,738 & 656 & -- & -- \\
+ & valid & 429 & 217 & 78 & 76.0 & 0.5 \\
+ & test & 424 & 218 & 75 & 79.7 & 1.2 \\
+\midrule
+Random (RQ5 only) & train & 3,285 & 1,930 & 668 & -- & -- \\
+ & valid & 411 & 383 & 230 & 93.4 & 66.9 \\
+ & test & 411 & 382 & 224 & 93.7 & 69.6 \\
+\bottomrule
+\end{tabular}}
+\end{table}

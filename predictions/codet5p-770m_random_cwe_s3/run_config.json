@@ -1,0 +1,19 @@
+{
+  "model": "Salesforce/codet5p-770m",
+  "split_dir": "data/splits/random",
+  "out": "/kaggle/working/runs/codet5p-770m_random_cwe_s3",
+  "target": "cwe_summary",
+  "negatives": false,
+  "max_src_len": 512,
+  "max_tgt_len": 64,
+  "epochs": 20,
+  "patience": 2,
+  "lr": 5e-05,
+  "bs": 1,
+  "grad_accum": 8,
+  "beams": 4,
+  "seed": 3,
+  "limit": 0,
+  "grad_ckpt": true,
+  "optim": "adamw_torch_fused"
+}

@@ -1,0 +1,10 @@
+torch==2.2.2
+transformers==4.46.3  # 4.44.2 needs tokenizers 0.19, which has no Python 3.13 wheel (Kaggle)
+accelerate==0.34.2
+sentencepiece
+numpy<2
+sacrebleu==2.4.3
+rouge-score==0.1.2
+bert-score==0.3.13
+peft==0.12.0
+scipy

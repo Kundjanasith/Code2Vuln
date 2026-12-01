@@ -1,0 +1,10 @@
+# Kaggle: keep Kaggle's preinstalled torch (2.2.2 has no wheel for its Python) and numpy (torch is built against it).
+# Everything the scripts call is pinned to the same versions as requirements.txt.
+transformers==4.46.3  # 4.44.2 needs tokenizers 0.19, which has no Python 3.13 wheel (Kaggle)
+accelerate==0.34.2
+peft==0.12.0
+sacrebleu==2.4.3
+rouge-score==0.1.2
+bert-score==0.3.13
+sentencepiece
+scipy

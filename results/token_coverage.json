@@ -1,0 +1,86 @@
+{
+  "n_functions": 4107,
+  "pct_with_identified_change": 100.0,
+  "budgets": [
+    256,
+    512,
+    1024
+  ],
+  "tokenizers": {
+    "Salesforce/codet5-base": {
+      "token_len_percentiles": {
+        "25": 153,
+        "50": 305,
+        "75": 610,
+        "90": 1154,
+        "95": 1741,
+        "99": 4579
+      },
+      "pct_fully_covered": {
+        "256": 43.0,
+        "512": 70.0,
+        "1024": 87.9
+      },
+      "pct_first_change_covered": {
+        "256": 76.2,
+        "512": 89.6,
+        "1024": 96.5
+      },
+      "pct_all_changes_covered": {
+        "256": 62.0,
+        "512": 83.0,
+        "1024": 94.8
+      }
+    },
+    "Salesforce/codet5p-220m": {
+      "token_len_percentiles": {
+        "25": 153,
+        "50": 305,
+        "75": 610,
+        "90": 1154,
+        "95": 1741,
+        "99": 4579
+      },
+      "pct_fully_covered": {
+        "256": 43.0,
+        "512": 70.0,
+        "1024": 87.9
+      },
+      "pct_first_change_covered": {
+        "256": 76.2,
+        "512": 89.6,
+        "1024": 96.5
+      },
+      "pct_all_changes_covered": {
+        "256": 62.0,
+        "512": 83.0,
+        "1024": 94.8
+      }
+    },
+    "Qwen/Qwen2.5-Coder-0.5B-Instruct": {
+      "token_len_percentiles": {
+        "25": 120,
+        "50": 242,
+        "75": 485,
+        "90": 922,
+        "95": 1388,
+        "99": 3583
+      },
+      "pct_fully_covered": {
+        "256": 52.1,
+        "512": 76.5,
+        "1024": 91.7
+      },
+      "pct_first_change_covered": {
+        "256": 80.9,
+        "512": 92.2,
+        "1024": 97.4
+      },
+      "pct_all_changes_covered": {
+        "256": 69.3,
+        "512": 87.4,
+        "1024": 96.4
+      }
+    }
+  }
+}

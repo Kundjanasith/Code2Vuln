@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{RQ3: ablations of CodeT5+ 770M on the repository-disjoint split}\label{tab:rq3}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrl}
+\toprule
+Variant & $n$ & ROUGE-L$_\text{full}$ & ROUGE-L$_\text{sum}$ & BERTSc.$_\text{sum}$ & CWE Acc. & Detection \\
+\midrule
+Default: CWE + summary, 512 tokens & 3 & 22.7 {\scriptsize$\pm$1.4} & 14.6 {\scriptsize$\pm$1.7} & 6.9 {\scriptsize$\pm$3.0} & 14.1 {\scriptsize$\pm$1.3} &  \\
+Input budget 256 tokens & 1 & 21.1 & 12.9 & 6.5 & 13.0 &  \\
+Input budget 1024 tokens & 1 & 23.9 & 15.9 & 7.8 & 14.6 &  \\
+Target: summary only (no CWE) & 1 & 14.3 & 14.3 & 6.2 & 0.0 &  \\
++ patched functions as negatives & 1 & 4.6 & 5.5 & 2.6 & 0.0 & Det.\ F1 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

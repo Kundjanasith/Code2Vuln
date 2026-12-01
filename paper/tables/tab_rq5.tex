@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{RQ5: CodeT5+ 770M under three evaluation protocols}\label{tab:rq5}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrr}
+\toprule
+Protocol & ROUGE-L$_\text{full}$ & ROUGE-L$_\text{sum}$ & BERTSc.$_\text{sum}$ & BLEU-4 & CWE Acc. & CWE F1$_\text{macro}$ \\
+\midrule
+Random (naive) & 42.9 {\scriptsize$\pm$2.7} & 37.1 {\scriptsize$\pm$2.9} & 33.6 {\scriptsize$\pm$3.8} & 25.7 {\scriptsize$\pm$3.7} & 41.3 {\scriptsize$\pm$3.0} & 25.2 {\scriptsize$\pm$3.8} \\
+Repo-disjoint & 22.7 {\scriptsize$\pm$1.4} & 14.6 {\scriptsize$\pm$1.7} & 6.9 {\scriptsize$\pm$3.0} & 2.1 {\scriptsize$\pm$0.6} & 14.1 {\scriptsize$\pm$1.3} & 3.2 {\scriptsize$\pm$0.7} \\
+Temporal & 17.5 {\scriptsize$\pm$0.2} & 9.4 {\scriptsize$\pm$0.8} & 7.0 {\scriptsize$\pm$1.7} & 1.2 {\scriptsize$\pm$0.1} & 15.5 {\scriptsize$\pm$0.7} & 3.2 {\scriptsize$\pm$0.9} \\
+\bottomrule
+\end{tabular}}
+\end{table}

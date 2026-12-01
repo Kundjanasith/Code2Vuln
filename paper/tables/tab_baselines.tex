@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{Non-learning baselines compared with the best fine-tuned model}\label{tab:baselines}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrrr}
+\toprule
+Split & Method & ROUGE-L$_\text{full}$ & ROUGE-L$_\text{sum}$ & BERTSc.$_\text{sum}$ & BLEU-4 & CWE Acc. & CWE F1$_\text{macro}$ \\
+\midrule
+\multirow{3}{*}{Repo-disjoint} & Majority & 15.4 & 8.1 & 0.7 & 0.2 & 8.2 & 0.2 \\
+ & BM25 retrieval & 15.2 & 7.4 & 2.5 & 0.5 & 10.1 & 6.3 \\
+ & CodeT5+ 770M & 22.7 {\scriptsize$\pm$1.4} & 14.6 {\scriptsize$\pm$1.7} & 6.9 {\scriptsize$\pm$3.0} & 2.1 {\scriptsize$\pm$0.6} & 14.1 {\scriptsize$\pm$1.3} & 3.2 {\scriptsize$\pm$0.7} \\
+\midrule
+\multirow{3}{*}{Temporal} & Majority & 12.7 & 5.7 & -0.3 & 0.1 & 7.9 & 0.2 \\
+ & BM25 retrieval & 18.8 & 12.1 & 8.9 & 3.5 & 16.0 & 10.0 \\
+ & CodeT5+ 770M & 17.5 {\scriptsize$\pm$0.2} & 9.4 {\scriptsize$\pm$0.8} & 7.0 {\scriptsize$\pm$1.7} & 1.2 {\scriptsize$\pm$0.1} & 15.5 {\scriptsize$\pm$0.7} & 3.2 {\scriptsize$\pm$0.9} \\
+\midrule
+\multirow{3}{*}{Random} & Majority & 10.3 & 3.9 & 1.1 & 0.1 & 4.0 & 0.1 \\
+ & BM25 retrieval & 53.2 & 48.7 & 46.5 & 42.0 & 50.0 & 42.9 \\
+ & CodeT5+ 770M & 42.9 {\scriptsize$\pm$2.7} & 37.1 {\scriptsize$\pm$2.9} & 33.6 {\scriptsize$\pm$3.8} & 25.7 {\scriptsize$\pm$3.7} & 41.3 {\scriptsize$\pm$3.0} & 25.2 {\scriptsize$\pm$3.8} \\
+\bottomrule
+\end{tabular}}
+\end{table}

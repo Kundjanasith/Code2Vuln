@@ -1,0 +1,19 @@
+raw groups (package,version): 75,149
+distinct packages: 1,125
+distinct target strings: 3,179
+
+=== RANDOM example-level 80/10/10 (paper's protocol)  (train=60,119  test=7,515)
+test rows whose PACKAGE appears in train :  99.9%
+test rows whose exact TARGET is in train :  98.5%
+baseline (no code input)        BLEU  ROUGE-1  ROUGE-L   exact
+package-name lookup            71.55   0.9058   0.9047   76.4%
+global majority                 0.00   0.0936   0.0936    2.2%
+
+=== PACKAGE-DISJOINT 80/10/10  (train=61,187  test=7,001)
+test rows whose PACKAGE appears in train :   0.0%
+test rows whose exact TARGET is in train :   2.7%
+baseline (no code input)        BLEU  ROUGE-1  ROUGE-L   exact
+package-name lookup             0.00   0.0796   0.0796    1.6%
+global majority                 0.00   0.0796   0.0796    1.6%
+
+sacreBLEU signature: nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.4.3; ROUGE = rouge-score F1 with stemming, mean over samples (0-1)

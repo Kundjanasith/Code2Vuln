@@ -1,0 +1,17 @@
+{
+  "model": "Salesforce/codet5-base",
+  "split_dir": "data/splits/temporal",
+  "out": "/kaggle/working/runs/codet5-base_temporal_cwe_s3",
+  "target": "cwe_summary",
+  "negatives": false,
+  "max_src_len": 512,
+  "max_tgt_len": 64,
+  "epochs": 20,
+  "patience": 2,
+  "lr": 5e-05,
+  "bs": 8,
+  "grad_accum": 1,
+  "beams": 4,
+  "seed": 3,
+  "limit": 0
+}

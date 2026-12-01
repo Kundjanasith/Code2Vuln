@@ -1,0 +1,57 @@
+== funnel
+  advisories_deduplicated                  7060
+  with_github_fix_commit                   4341
+  fix_commits_processed                    5304
+  fix_commit_status                        {'ok': 3703, 'no_python_change': 1085, 'no_function_level_change': 452, 'fetch_failed': 62, 'no_parent': 1, 'timeout': 1}
+  function_rows                            19920
+  function_rows_by_tier                    {'noisy': 15155, 'standard': 3729, 'strict': 1036}
+  advisories_with_function_rows            3093
+  final_functions_strict_standard_dedup    4107
+  final_advisories                         2173
+  final_repos                              718
+== per_year
+  2009                                     {'advisories': 3, 'with_fix': 0, 'pct_with_fix': 0.0, 'in_final_dataset': 0}
+  2012                                     {'advisories': 1, 'with_fix': 1, 'pct_with_fix': 100.0, 'in_final_dataset': 1}
+  2013                                     {'advisories': 2, 'with_fix': 0, 'pct_with_fix': 0.0, 'in_final_dataset': 0}
+  2014                                     {'advisories': 1, 'with_fix': 0, 'pct_with_fix': 0.0, 'in_final_dataset': 0}
+  2015                                     {'advisories': 1, 'with_fix': 0, 'pct_with_fix': 0.0, 'in_final_dataset': 0}
+  2017                                     {'advisories': 12, 'with_fix': 3, 'pct_with_fix': 25.0, 'in_final_dataset': 2}
+  2018                                     {'advisories': 126, 'with_fix': 59, 'pct_with_fix': 46.8, 'in_final_dataset': 37}
+  2019                                     {'advisories': 112, 'with_fix': 68, 'pct_with_fix': 60.7, 'in_final_dataset': 31}
+  2020                                     {'advisories': 145, 'with_fix': 115, 'pct_with_fix': 79.3, 'in_final_dataset': 44}
+  2021                                     {'advisories': 522, 'with_fix': 408, 'pct_with_fix': 78.2, 'in_final_dataset': 109}
+  2022                                     {'advisories': 1388, 'with_fix': 834, 'pct_with_fix': 60.1, 'in_final_dataset': 360}
+  2023                                     {'advisories': 533, 'with_fix': 369, 'pct_with_fix': 69.2, 'in_final_dataset': 204}
+  2024                                     {'advisories': 727, 'with_fix': 464, 'pct_with_fix': 63.8, 'in_final_dataset': 254}
+  2025                                     {'advisories': 813, 'with_fix': 485, 'pct_with_fix': 59.7, 'in_final_dataset': 260}
+  2026                                     {'advisories': 2674, 'with_fix': 1535, 'pct_with_fix': 57.4, 'in_final_dataset': 871}
+== severity_pct
+  all_advisories                           {'MODERATE': 37.5, 'HIGH': 36.6, 'CRITICAL': 11.0, 'LOW': 7.8, 'none': 7.1}
+  with_fix                                 {'MODERATE': 40.4, 'HIGH': 37.7, 'CRITICAL': 10.8, 'LOW': 8.9, 'none': 2.2}
+  final_dataset_advisories                 {'MODERATE': 40.7, 'HIGH': 39.0, 'CRITICAL': 12.1, 'LOW': 7.0, 'none': 1.2}
+== cwe
+  distinct_cwes_with_fix                   323
+  distinct_cwes_final                      261
+  pct_with_fix_having_cwe                  95.5
+  pct_with_fix_covered_by_top10            42.9
+  pct_final_functions_multi_cwe            21.5
+  singleton_cwes_final                     41
+== top5_cwe_by_period
+  <=2020                                   [('CWE-20', 11.4), ('CWE-79', 10.6), ('CWE-119', 6.5), ('CWE-125', 5.3), ('CWE-601', 4.1)]
+  2021-2023                                [('CWE-79', 8.5), ('CWE-20', 7.9), ('CWE-200', 6.1), ('CWE-22', 4.5), ('CWE-125', 4.3)]
+  2024-2025                                [('CWE-22', 9.7), ('CWE-79', 8.9), ('CWE-502', 7.6), ('CWE-94', 5.0), ('CWE-770', 3.8)]
+  2026                                     [('CWE-22', 11.3), ('CWE-400', 7.7), ('CWE-918', 7.2), ('CWE-770', 5.4), ('CWE-200', 4.5)]
+== concentration
+  distinct_packages_with_fix               1344
+  distinct_repos_with_fix                  1107
+  top10_repos                              [('tensorflow/tensorflow', 426), ('django/django', 140), ('apache/airflow', 107), ('python-pillow/pillow', 107), ('vllm-project/vllm', 79), ('open-webui/open-webui', 74), ('mlflow/mlflow', 63), ('py-pdf/pypdf', 60), ('ansible/ansible', 55), ('aio-libs/aiohttp', 54)]
+  pct_advisories_in_top10_repos            26.3
+  pct_advisories_in_top1pct_repos          27.5
+  pct_repos_with_one_advisory              61.6
+  gini_advisories_per_repo                 0.664
+  pct_advisories_listing_multiple_packages 14.2
+== granularity_final
+  functions_per_advisory_p50_p90_max       [1, 4, 5]
+  pct_advisories_single_function           50.8
+  function_lines_p25_p50_p75_p90_p99       [14, 28, 56, 106, 454]
+  tier                                     {'strict': 986, 'standard': 3121}

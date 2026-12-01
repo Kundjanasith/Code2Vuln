@@ -1,0 +1,20 @@
+rows: 19,920 -> tier filter 4,765 -> dedup 4,107
+
+== repo_disjoint
+  train {'functions': 3232, 'advisories': 1740, 'repos': 575, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': None, 'pct_summary_seen_in_train': None, 'with_cwe': 3138, 'date_range': ['2012-09-05', '2026-11-06']}
+  valid {'functions': 442, 'advisories': 228, 'repos': 72, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 0.0, 'pct_summary_seen_in_train': 0.2, 'with_cwe': 428, 'date_range': ['2018-07-12', '2026-10-28']}
+  test  {'functions': 433, 'advisories': 208, 'repos': 71, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 0.0, 'pct_summary_seen_in_train': 1.8, 'with_cwe': 424, 'date_range': ['2018-07-13', '2026-10-30']}
+
+temporal cut-offs: valid from 2026-07-21, test from 2026-09-23
+
+== temporal
+  train {'functions': 3254, 'advisories': 1738, 'repos': 656, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': None, 'pct_summary_seen_in_train': None, 'with_cwe': 3144, 'date_range': ['2012-09-05', '2026-07-20']}
+  valid {'functions': 429, 'advisories': 217, 'repos': 78, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 76.0, 'pct_summary_seen_in_train': 0.5, 'with_cwe': 427, 'date_range': ['2026-07-21', '2026-09-22']}
+  test  {'functions': 424, 'advisories': 218, 'repos': 75, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 79.7, 'pct_summary_seen_in_train': 1.2, 'with_cwe': 419, 'date_range': ['2026-09-23', '2026-11-06']}
+
+== random
+  train {'functions': 3285, 'advisories': 1930, 'repos': 668, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': None, 'pct_summary_seen_in_train': None, 'with_cwe': 3189, 'date_range': ['2017-04-24', '2026-11-06']}
+  valid {'functions': 411, 'advisories': 383, 'repos': 230, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 93.4, 'pct_summary_seen_in_train': 66.9, 'with_cwe': 405, 'date_range': ['2012-09-05', '2026-11-06']}
+  test  {'functions': 411, 'advisories': 382, 'repos': 224, 'dropped_code_overlap_with_train': 0, 'pct_repo_seen_in_train': 93.7, 'pct_summary_seen_in_train': 69.6, 'with_cwe': 396, 'date_range': ['2018-07-12', '2026-10-30']}
+
+top CWEs (deduplicated): [('CWE-22', 379), ('CWE-400', 259), ('CWE-79', 246), ('CWE-770', 213), ('CWE-200', 204), ('CWE-20', 180), ('CWE-918', 174), ('CWE-94', 146), ('CWE-502', 138), ('CWE-78', 106)]

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3pt}
+\caption{Hierarchy-aware CWE accuracy and output diversity}\label{tab:hierarchy}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{CWE Acc.} & \multicolumn{3}{c}{Outputs} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Split & Model & Exact & +Parent/child & +Siblings & Distinct CWEs & Distinct (\%) & Copied (\%) \\
+\midrule
+\multirow{5}{*}{Repo-disjoint} & CodeT5-small & 8.1 & 9.5 & 10.7 & 8 & 75.7 & 0.0 \\
+ & CodeT5-base & 11.7 & 13.6 & 15.6 & 12 & 80.7 & 0.0 \\
+ & CodeT5+ 220M & 11.5 & 13.2 & 15.8 & 14 & 78.6 & 1.0 \\
+ & CodeT5+ 770M & 13.9 & 16.7 & 18.4 & 16 & 67.7 & 4.2 \\
+ & BM25 retrieval & 10.3 & 12.3 & 13.9 & 86 & 58.5 & 100.0 \\
+\midrule
+\multirow{5}{*}{Temporal} & CodeT5-small & 12.2 & 16.7 & 19.5 & 10 & 78.2 & 0.0 \\
+ & CodeT5-base & 7.8 & 9.9 & 13.1 & 10 & 74.2 & 0.1 \\
+ & CodeT5+ 220M & 15.8 & 22.7 & 25.7 & 18 & 63.7 & 3.6 \\
+ & CodeT5+ 770M & 15.1 & 21.5 & 24.6 & 14 & 53.4 & 2.0 \\
+ & BM25 retrieval & 15.5 & 19.7 & 23.9 & 83 & 53.8 & 100.0 \\
+\midrule
+\multirow{2}{*}{Random} & CodeT5+ 770M & 41.3 & 44.9 & 46.9 & 77 & 88.6 & 40.9 \\
+ & BM25 retrieval & 50.0 & 51.8 & 53.8 & 106 & 83.5 & 100.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

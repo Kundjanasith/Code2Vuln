@@ -1,0 +1,1 @@
+["funnel", "per_year", "severity_pct", "cwe", "top5_cwe_by_period", "concentration", "granularity_final"]

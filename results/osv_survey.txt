@@ -1,0 +1,9 @@
+non-malicious, non-withdrawn records : 14,209
+deduplicated advisories              : 7,060
+  with >=1 GitHub fix commit         : 4,341 (61.5%)
+  with fix commit AND CWE            : 4,145
+  with fix commit AND summary        : 4,262
+  distinct packages (with fix)       : 1,344
+  distinct repos (with fix)          : 1,107
+  published per year (with fix)      : {'2012': 1, '2017': 3, '2018': 59, '2019': 68, '2020': 115, '2021': 408, '2022': 834, '2023': 369, '2024': 464, '2025': 485, '2026': 1535}
+  top CWEs (with fix): [('CWE-22', 345), ('CWE-79', 306), ('CWE-400', 219), ('CWE-20', 217), ('CWE-200', 193), ('CWE-770', 159), ('CWE-918', 159), ('CWE-94', 157), ('CWE-502', 140), ('CWE-125', 109), ('CWE-787', 101), ('CWE-78', 80), ('CWE-476', 80), ('CWE-1333', 78), ('CWE-863', 76)]

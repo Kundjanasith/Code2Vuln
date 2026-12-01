@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{RQ2: fine-tuned models on the leakage-controlled splits}\label{tab:rq2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrrrr}
+\toprule
+Split & Model & Params & ROUGE-L$_\text{full}$ & ROUGE-L$_\text{sum}$ & BERTSc.$_\text{sum}$ & BLEU-4 & CWE Acc. & CWE F1$_\text{macro}$ \\
+\midrule
+\multirow{4}{*}{Repo-disjoint} & CodeT5-small & 60M & 18.7 {\scriptsize$\pm$0.4} & 10.9 {\scriptsize$\pm$0.5} & 4.8 {\scriptsize$\pm$1.1} & 1.3 {\scriptsize$\pm$0.4} & 8.0 {\scriptsize$\pm$4.2} & 0.8 {\scriptsize$\pm$0.6} \\
+ & CodeT5-base & 220M & 20.2 {\scriptsize$\pm$0.7} & 12.3 {\scriptsize$\pm$0.6} & \textbf{7.5 {\scriptsize$\pm$0.6}} & 1.8 {\scriptsize$\pm$0.7} & 11.7 {\scriptsize$\pm$1.4} & 2.0 {\scriptsize$\pm$1.3} \\
+ & CodeT5+ 220M & 220M & 21.2 {\scriptsize$\pm$2.0} & 13.9 {\scriptsize$\pm$1.4} & 6.9 {\scriptsize$\pm$2.7} & \textbf{2.1 {\scriptsize$\pm$0.8}} & 11.5 {\scriptsize$\pm$7.9} & 2.4 {\scriptsize$\pm$2.6} \\
+ & CodeT5+ 770M & 770M & \textbf{22.7 {\scriptsize$\pm$1.4}} & \textbf{14.6 {\scriptsize$\pm$1.7}} & 6.9 {\scriptsize$\pm$3.0} & 2.1 {\scriptsize$\pm$0.6} & \textbf{14.1 {\scriptsize$\pm$1.3}} & \textbf{3.2 {\scriptsize$\pm$0.7}} \\
+\midrule
+\multirow{4}{*}{Temporal} & CodeT5-small & 60M & 16.6 {\scriptsize$\pm$0.7} & 8.9 {\scriptsize$\pm$0.7} & \textbf{7.2 {\scriptsize$\pm$0.9}} & 1.1 {\scriptsize$\pm$0.2} & 12.2 {\scriptsize$\pm$3.4} & 1.2 {\scriptsize$\pm$0.4} \\
+ & CodeT5-base & 220M & 17.0 {\scriptsize$\pm$0.8} & 9.7 {\scriptsize$\pm$1.0} & 5.8 {\scriptsize$\pm$1.8} & 1.4 {\scriptsize$\pm$0.1} & 7.8 {\scriptsize$\pm$0.1} & 0.8 {\scriptsize$\pm$0.2} \\
+ & CodeT5+ 220M & 220M & \textbf{18.2 {\scriptsize$\pm$2.2}} & \textbf{10.8 {\scriptsize$\pm$1.8}} & 4.5 {\scriptsize$\pm$4.2} & \textbf{2.3 {\scriptsize$\pm$0.8}} & \textbf{16.2 {\scriptsize$\pm$4.5}} & \textbf{3.9 {\scriptsize$\pm$2.6}} \\
+ & CodeT5+ 770M & 770M & 17.5 {\scriptsize$\pm$0.2} & 9.4 {\scriptsize$\pm$0.8} & 7.0 {\scriptsize$\pm$1.7} & 1.2 {\scriptsize$\pm$0.1} & 15.5 {\scriptsize$\pm$0.7} & 3.2 {\scriptsize$\pm$0.9} \\
+\bottomrule
+\end{tabular}}
+\end{table}

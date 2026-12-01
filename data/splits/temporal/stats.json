@@ -1,0 +1,41 @@
+{
+  "train": {
+    "functions": 3254,
+    "advisories": 1738,
+    "repos": 656,
+    "dropped_code_overlap_with_train": 0,
+    "pct_repo_seen_in_train": null,
+    "pct_summary_seen_in_train": null,
+    "with_cwe": 3144,
+    "date_range": [
+      "2012-09-05",
+      "2026-07-20"
+    ]
+  },
+  "valid": {
+    "functions": 429,
+    "advisories": 217,
+    "repos": 78,
+    "dropped_code_overlap_with_train": 0,
+    "pct_repo_seen_in_train": 76.0,
+    "pct_summary_seen_in_train": 0.5,
+    "with_cwe": 427,
+    "date_range": [
+      "2026-07-21",
+      "2026-09-22"
+    ]
+  },
+  "test": {
+    "functions": 424,
+    "advisories": 218,
+    "repos": 75,
+    "dropped_code_overlap_with_train": 0,
+    "pct_repo_seen_in_train": 79.7,
+    "pct_summary_seen_in_train": 1.2,
+    "with_cwe": 419,
+    "date_range": [
+      "2026-09-23",
+      "2026-11-06"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\small\setlength{\tabcolsep}{3.5pt}
+\caption{Pairwise comparison of the models}\label{tab:pairwise}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lllrr}
+\toprule
+Split & Metric & Comparison & $p_\text{Holm}$ & $\hat{A}_{12}$ \\
+\midrule
+Repo-disj. & ROUGE-L & CodeT5-base vs CodeT5-small & $<$0.001 & 0.57 \\
+Repo-disj. & ROUGE-L & CodeT5-base vs CodeT5+ 220M & 0.250 & 0.47 \\
+Repo-disj. & ROUGE-L & CodeT5-base vs CodeT5+ 770M & $<$0.001 & 0.42 \\
+Repo-disj. & ROUGE-L & CodeT5-small vs CodeT5+ 220M & $<$0.001 & 0.44 \\
+Repo-disj. & ROUGE-L & CodeT5-small vs CodeT5+ 770M & $<$0.001 & 0.34 \\
+Repo-disj. & ROUGE-L & CodeT5+ 220M vs CodeT5+ 770M & $<$0.001 & 0.40 \\
+Repo-disj. & CWE hit & CodeT5-base vs CodeT5-small & 0.001 & 0.54 \\
+Repo-disj. & CWE hit & CodeT5-base vs CodeT5+ 220M & 0.611 & 0.50 \\
+Repo-disj. & CWE hit & CodeT5-base vs CodeT5+ 770M & 0.111 & 0.48 \\
+Repo-disj. & CWE hit & CodeT5-small vs CodeT5+ 220M & 0.003 & 0.47 \\
+Repo-disj. & CWE hit & CodeT5-small vs CodeT5+ 770M & $<$0.001 & 0.46 \\
+Repo-disj. & CWE hit & CodeT5+ 220M vs CodeT5+ 770M & 0.029 & 0.47 \\
+Temporal & ROUGE-L & CodeT5-base vs CodeT5-small & 0.170 & 0.54 \\
+Temporal & ROUGE-L & CodeT5-base vs CodeT5+ 220M & 0.022 & 0.45 \\
+Temporal & ROUGE-L & CodeT5-base vs CodeT5+ 770M & 0.082 & 0.42 \\
+Temporal & ROUGE-L & CodeT5-small vs CodeT5+ 220M & 0.001 & 0.45 \\
+Temporal & ROUGE-L & CodeT5-small vs CodeT5+ 770M & 0.022 & 0.41 \\
+Temporal & ROUGE-L & CodeT5+ 220M vs CodeT5+ 770M & 0.403 & 0.49 \\
+Temporal & CWE hit & CodeT5-base vs CodeT5-small & 0.010 & 0.46 \\
+Temporal & CWE hit & CodeT5-base vs CodeT5+ 220M & $<$0.001 & 0.41 \\
+Temporal & CWE hit & CodeT5-base vs CodeT5+ 770M & $<$0.001 & 0.42 \\
+Temporal & CWE hit & CodeT5-small vs CodeT5+ 220M & 0.057 & 0.46 \\
+Temporal & CWE hit & CodeT5-small vs CodeT5+ 770M & 0.072 & 0.47 \\
+Temporal & CWE hit & CodeT5+ 220M vs CodeT5+ 770M & 0.830 & 0.51 \\
+\bottomrule
+\end{tabular}}
+\vspace{-5pt}
+\end{table}

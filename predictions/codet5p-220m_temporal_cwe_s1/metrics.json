@@ -1,0 +1,21 @@
+{
+  "n": 424,
+  "BLEU": 2.24,
+  "ROUGE-1": 19.5,
+  "ROUGE-L": 19.23,
+  "ROUGE-L_95CI": [
+    17.94,
+    20.53
+  ],
+  "CWE_n": 419,
+  "CWE_acc": 16.47,
+  "CWE_acc_95CI": [
+    12.89,
+    20.05
+  ],
+  "CWE_macroF1": 5.2,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.4.3",
+  "rouge": "rouge-score 0.1.2, F1, use_stemmer=True, mean over samples",
+  "BERTScore-F1": 23.96,
+  "bertscore": "bert-score roberta-large, rescale_with_baseline=True"
+}

@@ -1,0 +1,35 @@
+{
+  "n": 433,
+  "BLEU": 0.0,
+  "ROUGE-1": 4.63,
+  "ROUGE-L": 4.63,
+  "ROUGE-L_95CI": [
+    3.91,
+    5.31
+  ],
+  "CWE_n": 424,
+  "CWE_acc": 0.0,
+  "CWE_acc_95CI": [
+    0.0,
+    0.0
+  ],
+  "CWE_macroF1": 0.0,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.4.3",
+  "rouge": "rouge-score 0.1.2, F1, use_stemmer=True, mean over samples",
+  "detection": {
+    "n": 854,
+    "acc": 49.3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "confusion_tp_fp_fn_tn": [
+      0,
+      0,
+      433,
+      421
+    ]
+  },
+  "text_metrics_on": "vulnerable functions only (label 1)",
+  "BERTScore-F1": -4.12,
+  "bertscore": "bert-score roberta-large, rescale_with_baseline=True"
+}
